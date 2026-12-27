@@ -20,9 +20,9 @@ KARP is the theater group I'm in with my friends. "Karp" is Polish for carp, whi
 
 ![Schematic](2026-12-27_17-22-13.png)
 
-## PCB
+## Layout
 
-![PCB](2026-12-27_17-29-54.png)
+![PCB](pcb-layout.png)
 
 ## Bill of Materials
 
