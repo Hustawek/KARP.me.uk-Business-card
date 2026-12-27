@@ -30,5 +30,5 @@ KARP is the theater group I'm in with my friends. "Karp" is Polish for carp, whi
 |---|---|---:|---|
 | U1 | NT3H2111W0FHKH NFC chip | 1 | C710403 |
 | D1 | LED, 0805 | 1 | C2296 |
-| R1 | 47 Ω resistor, 0603 | 1 | C23182 |
+| R1 | 47 Ω resistor, 0603 | 1 | C114623 |
 | C1 | 220 nF capacitor, 0603 | 1 | C21120 |
