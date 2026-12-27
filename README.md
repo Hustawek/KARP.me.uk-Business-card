@@ -26,9 +26,11 @@ KARP is the theater group I'm in with my friends. "Karp" is Polish for carp, whi
 
 ## Bill of Materials
 
-| Designator | Part | Quantity | LCSC part |
-|---|---|---:|---|
-| U1 | NT3H2111W0FHKH NFC chip | 1 | C710403 |
-| D1 | LED, 0805 | 1 | C2296 |
-| R1 | 47 Ω resistor, 0603 | 1 | C114623 |
-| C1 | 220 nF capacitor, 0603 | 1 | C21120 |
+| Designator | Part | Quantity | LCSC part | Cost for 5 cards |
+|---|---|---:|---|---:|
+| U1 | NT3H2111W0FHKH NFC chip | 1 | C710403 | $2.74 |
+| D1 | LED, 0805 | 1 | C2296 | $0.63 |
+| R1 | 47 Ω resistor, 0603 | 1 | C114623 | $0.22 |
+| C1 | 220 nF capacitor, 0603 | 1 | C21120 | $0.75 |
+| PCB | black with white silkscreen at JLCPCB | 1 | – | $2.00 |
+| **Total** | | | | **$6.34** |
